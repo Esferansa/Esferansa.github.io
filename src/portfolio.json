@@ -1,0 +1,274 @@
+{
+  "profile": {
+    "name": "이택형",
+    "role": "C#/.NET 개발자",
+    "duration": "12년 5개월",
+    "focus": "MES·ERP·인트라넷 등 기업 업무시스템을 개발하고 유지보수해 왔습니다.",
+    "summary": "제조 현장의 작업 지시와 품목 검증, ERP 입금 대사 기능을 구현했습니다. 기존 시스템을 웹으로 전환하고 대용량 데이터 조회 방식을 개선했습니다."
+  },
+  "strengths": [
+    {
+      "title": "Legacy Modernization",
+      "description": "VB 기반 프로그램을 ASP.NET 웹 환경으로 전환하는 작업에 참여하고 PHP 시스템을 .NET으로 이전했습니다."
+    },
+    {
+      "title": "System Integration",
+      "description": "더존 ERP와 은행망을 연결해 입금 내역을 대사하고, 바코드 스캐너와 라벨 프린터를 생산 공정에 연동했습니다."
+    },
+    {
+      "title": "Performance Optimization",
+      "description": "대용량 데이터 조회의 병목을 점검하고 저장 프로시저와 SQL을 수정해 웹 화면의 페이징 방식을 개선했습니다."
+    },
+    {
+      "title": "AI-Assisted Development",
+      "description": "개인 프로젝트에서 Codex CLI와 Herdr로 AI 에이전트별 역할을 나누고 설계·구현·코드 검토·테스트를 단계별로 진행합니다. AI가 제안한 설계와 코드는 독립 검토와 테스트로 검증합니다."
+    }
+  ],
+  "skills": [
+    {
+      "category": "주력 실무",
+      "items": [
+        "C#",
+        ".NET / ASP.NET MVC / ASP.NET Core",
+        "WinForms / WPF",
+        "MSSQL / MySQL",
+        "Stored Procedure / SQL",
+        "JavaScript / HTML / CSS",
+        "REST API 연동",
+        "TCP Socket"
+      ]
+    },
+    {
+      "category": "기타 실무 경험",
+      "items": [
+        "Java / Spring Framework / JSP / MyBatis (약 1년)",
+        "Classic ASP",
+        "VB.NET",
+        "PHP",
+        "SVN / VisualSVN",
+        "Jira",
+        "ERP / MES / SCM / WMS",
+        "외부 시스템 및 하드웨어 연동"
+      ]
+    },
+    {
+      "category": "개인 프로젝트 및 학습 경험",
+      "items": [
+        "React / TypeScript",
+        "Python",
+        "Git / GitHub",
+        "Git Worktree",
+        "Azure Web App / Azure SQL Database",
+        "SQLite",
+        "OpenCV / OCR",
+        "Reinforcement Learning",
+        "PyTorch",
+        "Dueling DQN / CNN / Ray",
+        "Gemini API"
+      ]
+    },
+    {
+      "category": "AI 활용 개발 도구 및 개발 방식",
+      "note": "개인 프로젝트에서 활용",
+      "items": ["OpenAI Codex CLI", "Herdr", "Multi-Agent Development", "AI 기반 코드 리뷰", "테스트 및 검증 자동화"]
+    }
+  ],
+  "experience": [
+    {
+      "company": "크리샤㈜",
+      "period": "2020.10 ~ 2024.12",
+      "role": "앱개발팀 / 대리",
+      "projects": [
+        {
+          "name": "전사적 제조실행시스템(MES) 구축 및 고도화",
+          "techStack": ["ASP.NET", ".NET", "VB", "PHP", "Stored Procedure"],
+          "details": [
+            "VB 기반 클라이언트 프로그램의 ASP.NET 웹 전환에 참여하고 PHP 시스템을 .NET으로 이전",
+            "대용량 데이터를 조회하는 저장 프로시저를 수정하고 웹 화면의 페이징 방식 개선",
+            "포인트·예치금·세금계산서·현금영수증 자동 연동 기능 추가"
+          ]
+        },
+        {
+          "name": "하드웨어 연동 및 공정 자동화",
+          "period": "2024.04 ~ 2024.05",
+          "techStack": ["바코드 스캐너", "라벨 프린터"],
+          "details": ["작업 지시서의 바코드를 스캔해 품목을 검증하는 기능 개발", "작업 완료 시 라벨 프린터로 운송장을 출력하는 기능 구현"]
+        }
+      ]
+    },
+    {
+      "company": "㈜페라솔루션",
+      "period": "2017.10 ~ 2020.04",
+      "role": "개발팀 / 대리",
+      "projects": [
+        {
+          "name": "인쇄 자동견적 ERP 및 MES 구축",
+          "techStack": ["Windows Tablet", "더존 ERP", "은행망 연동", "카카오톡", "팩스"],
+          "details": ["현장 작업자를 위한 Windows 태블릿 전용 입력 프로그램 개발", "더존 ERP와 은행망을 연동해 입금 내역을 자동 대사하는 모듈 구축", "카카오톡과 팩스로 작업 지시서를 자동 전송하는 기능 구현"]
+        },
+        {
+          "name": "인쇄 제조 MES/POP 시스템 2.0 신규 개발 및 전환",
+          "note": "Java 상용 실무 약 1년",
+          "techStack": ["Java", "Spring Framework", "JSP", "MyBatis", "SQL"],
+          "details": [
+            "기존 C# 기반 프로그램을 2.0으로 전환하는 신규 개발 프로젝트에 참여",
+            "Java와 Spring Framework로 제조 현장의 MES/POP 업무 기능을 개발하고 JSP로 화면 구현",
+            "Controller와 Service 계층의 업무 로직 구현",
+            "MyBatis Mapper와 SQL 작성"
+          ]
+        }
+      ]
+    },
+    {
+      "company": "이엠아이",
+      "period": "2016.10 ~ 2017.07",
+      "role": "웹개발팀 / 사원",
+      "projects": [
+        {
+          "name": "웹사이트 구축 및 유지보수",
+          "techStack": ["웹사이트 개발", "유지보수"],
+          "details": ["농협 CS 통계 페이지와 기업·서비스 홈페이지 신규 개발 및 개편"]
+        }
+      ]
+    },
+    {
+      "company": "㈜모션아이 & ㈜엠웍스",
+      "period": "2011.10 ~ 2016.06",
+      "role": "개발팀 / 대리 및 사원",
+      "projects": [
+        {
+          "name": "엔터프라이즈 사내 인트라넷 및 솔루션 개발",
+          "techStack": ["인트라넷", "MS Office Add-in", "업무관리 시스템"],
+          "details": ["유한킴벌리, 서울대학교 등 기업·기관의 브랜드 사이트와 인트라넷 개발", "KT MS Office Add-in 제작 및 사내 업무관리 홈페이지 구축"]
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "M5 판매 데이터 기반 SCM 분석 시스템",
+      "period": "2026.09 - 진행 중",
+      "projectType": "개인 학습용 프로젝트",
+      "techStack": ["C#", "ASP.NET Core (.NET 10)", "SQLite", "JavaScript", "HTML / CSS"],
+      "description": [
+        "M5 공개 판매·달력·가격 CSV를 SQLite에 적재하고, 매장·상품별 판매 조회 API 구현",
+        "원본과 DB의 행 수·판매량·가격 합계를 대조하고, SHA-256 해시로 적재 중 원본 변경 감지",
+        "외래 키와 무결성 검사를 통과한 임시 DB만 반영하고, 동일한 원본은 기존 DB 재사용",
+        "누락된 가격은 null로 보존하고, 적재·조회 및 중복·결측 거부를 확인하는 통합 테스트 작성",
+        "일간·주간·월간 판매 그래프, 요약 통계, 일별 CSV 내보내기 구현"
+      ],
+      "nextSteps": "수요 예측, 재고 시뮬레이션, 강화학습 기반 발주, 시즌별 생산 계획, LLM 연동"
+    },
+    {
+      "title": "우마무스메 실시간 훈련 추천 및 육성 시뮬레이터 검증",
+      "period": "2026.05 - 진행 중",
+      "projectType": "개인 개발",
+      "techStack": ["Python", "PyQt6", "OpenCV", "EasyOCR", "PaddleOCR", "SQLite", "Java"],
+      "description": [
+        "별도 스레드에서 화면을 분석하고 스탯 상승치·실패율·서포트 카드를 점수화해 추천 훈련을 오버레이로 표시",
+        "EasyOCR과 PaddleOCR을 전환하고, 인식 결과를 캐시해 화면 전환 중 중복 분석을 줄임",
+        "턴별 분석 결과를 SQLite에 저장하고 가중치 변경 전후의 추천을 비교하는 백테스트 도구 구현"
+      ],
+      "nextSteps": "한국 서버의 실제 플레이 기록과 관측값을 대조하고 실행 간 상태·난수 간섭을 재검증한 뒤, 강화학습 기반 전략 비교 여부를 결정할 계획입니다.",
+      "id": "umamusume",
+      "sections": [
+        {
+          "title": "AI 기반 개발 환경 구성",
+          "details": [
+            "Codex CLI와 Herdr Core로 멀티에이전트 환경을 구성하고 Architect를 중심으로 역할과 작업 범위를 구분",
+            "Git 브랜치와 Worktree로 작업 공간을 분리하고, 별도 검토와 테스트를 통과한 작업만 로컬 develop 브랜치에 통합"
+          ]
+        },
+        {
+          "title": "검증 및 품질 관리",
+          "details": [
+            "관측 데이터 검수 단계에서 실패율 0%와 미판독을 구분하고, 중복 기록과 이전 화면의 지연 응답을 격리",
+            "합성 데이터 24개 시나리오에서 110행 중 19행을 격리하고, 원문 보존·데이터 무결성·일괄 처리 실패 시 롤백 등 회귀 테스트 8건 통과",
+            "한국 서버에 적용할 수 있는 범위와 데이터 사용 조건을 검토하고, 구현 결과와 검증 자료를 분리해 독립 검토"
+          ]
+        }
+      ],
+      "caseStudy": {
+        "title": "기술적 문제 해결 사례",
+        "items": [
+          {
+            "label": "문제",
+            "text": "URA 시뮬레이터의 기존 외부 제어 방식으로는 첫 관측값을 받지 못했습니다. 반복 실행 시 이전 상태와 난수가 다음 실행에 영향을 줄 가능성도 확인했습니다."
+          },
+          {
+            "label": "대응",
+            "text": "실행 조건과 관측 데이터를 분리한 테스트 환경을 구성했습니다. 같은 난수 시드로 반복·병렬 실행 결과를 대조하고 관측 기록의 무결성을 검사했습니다."
+          },
+          {
+            "label": "결과",
+            "text": "같은 시드로도 실행 결과가 달라지는 현상을 재현했습니다. 시뮬레이션의 신뢰성을 확보할 때까지 후속 구현과 강화학습을 보류했습니다."
+          }
+        ]
+      }
+    },
+    {
+      "title": "강화학습 기반 장기(Janggi) AI 엔진 및 파이프라인 구축",
+      "period": "2026.02 - 2026.05",
+      "projectType": "개인 학습용 프로젝트",
+      "techStack": ["Python", "Reinforcement Learning", "Dueling DQN", "CNN"],
+      "description": [
+        "장기판 상태를 CNN으로 인코딩하고 Dueling DQN으로 행동 가치를 계산하는 구조 설계",
+        "보드 상태를 바이트 단위로 추적하고 가상 이동 결과를 비교해 반복 수를 걸러내는 로직 구현",
+        "Double DQN과 Minimax 탐색을 조합하고, 초반 기물 이동과 진영 구축을 고려한 보상 규칙 설계",
+        "multiprocessing과 Ray로 경험 데이터를 병렬 수집하는 환경 구성"
+      ],
+      "githubLink": "https://github.com/Esferansa/janggi"
+    },
+    {
+      "title": "CartPole 강화학습 에이전트 구현 및 평가",
+      "period": "2026.01 - 2026.02",
+      "projectType": "개인 학습용 프로젝트",
+      "techStack": ["Python", "PyTorch", "Gymnasium", "NumPy", "Matplotlib", "TensorBoard"],
+      "description": [
+        "ChatGPT를 활용해 DQN부터 Dueling DQN, NoisyNet, C51까지 단계별로 구현하며 강화학습 실습",
+        "C51에 Double DQN 방식의 목표 계산, 우선순위 경험 재생(PER), n-step 보상 누적 적용",
+        "무작위 정책과 학습한 정책의 평균 보상을 비교하고 보상 추이와 에이전트 동작을 시각화",
+        "TensorBoard로 보상·손실을 기록하고 모델과 옵티마이저의 상태를 저장·복원하는 기능 구현",
+        "확률 분포의 합 보존, n-step 종료 처리, 기울기와 가중치 갱신을 검사하는 테스트 작성"
+      ],
+      "githubLink": "https://github.com/Esferansa/cartpole"
+    },
+    {
+      "title": "React 기반 개발자 포트폴리오",
+      "projectType": "개인 개발",
+      "techStack": ["React", "TypeScript", "CSS", "Vite", "GitHub Pages"],
+      "description": [
+        "소개·기술·경력·프로젝트를 React 컴포넌트로 분리하고, 기술 태그와 업무 목록을 경력과 개인 프로젝트에서 재사용",
+        "정적 JSON에 값이 있을 때만 기간·검증 사례·공개 링크를 표시하고, URL 해시로 섹션 이동 구현",
+        "화면 폭에 따라 고정 사이드바와 카드 배치를 조정하고 모바일에서는 한 열로 표시",
+        "TypeScript로 타입을 검사하고 Vite로 빌드한 정적 파일을 gh-pages로 GitHub Pages에 배포"
+      ]
+    }
+  ],
+  "workflow": [
+    {
+      "title": "요구사항 정의",
+      "text": "해결할 문제와 기대 동작을 정하고, 이번 작업에서 다룰 범위를 결정합니다."
+    },
+    {
+      "title": "설계 및 작업 분해",
+      "text": "설계 방향을 정하고 에이전트별 책임, 산출물과 검증 기준을 명시합니다."
+    },
+    {
+      "title": "AI 에이전트별 구현",
+      "text": "작업별로 독립된 공간을 배정하고 변경 내용이 담당 범위를 지키는지 확인합니다."
+    },
+    {
+      "title": "독립 코드 리뷰",
+      "text": "구현과 리뷰 역할을 분리하고 AI가 작성한 코드와 검토 의견을 직접 대조합니다."
+    },
+    {
+      "title": "테스트 및 검증",
+      "text": "회귀 테스트 결과를 확인하고 실패 조건을 재현해 원인과 영향을 분석합니다."
+    },
+    {
+      "title": "결과 확인 및 통합",
+      "text": "검증 기준을 충족한 변경만 통합하고, 남은 문제에 따라 후속 작업을 결정합니다."
+    }
+  ]
+}
